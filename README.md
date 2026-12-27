@@ -6,4 +6,4 @@ This is the project repository for the 2026 Agora Edtech Sprint (HCM) (VisionTec
 
 # launch
 
-1. Visit [https://healthsyncapp.netlify.app/](https://healthsyncapp.netlify.app/) directly to view the site in real time.
+Visit [https://healthsyncapp.netlify.app/](https://healthsyncapp.netlify.app/) directly to view the site in real time.
